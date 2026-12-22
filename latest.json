@@ -1,28 +1,28 @@
 {
-  "version": "1.2.5",
-  "tag": "v1.2.5",
-  "name": "v1.2.5",
-  "publishedAt": "2026-12-22T14:02:46.858Z",
+  "version": "1.2.6",
+  "tag": "v1.2.6",
+  "name": "v1.2.6",
+  "publishedAt": "2026-12-22T14:57:45.250Z",
   "assets": [
     {
       "name": "Train-Dispatcher-World-portable.exe",
-      "size": 74329437,
-      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.5/Train-Dispatcher-World-portable.exe"
+      "size": 74330749,
+      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.6/Train-Dispatcher-World-portable.exe"
     },
     {
       "name": "Train-Dispatcher-World-Setup.exe",
-      "size": 74495833,
-      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.5/Train-Dispatcher-World-Setup.exe"
+      "size": 74497146,
+      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.6/Train-Dispatcher-World-Setup.exe"
     },
     {
       "name": "Train-Dispatcher-World-Launcher-Setup.exe",
-      "size": 74470052,
-      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.5/Train-Dispatcher-World-Launcher-Setup.exe"
+      "size": 74470678,
+      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.6/Train-Dispatcher-World-Launcher-Setup.exe"
     },
     {
       "name": "Train-Dispatcher-World-Launcher.exe",
-      "size": 74315206,
-      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.5/Train-Dispatcher-World-Launcher.exe"
+      "size": 74315830,
+      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.6/Train-Dispatcher-World-Launcher.exe"
     }
   ]
 }
