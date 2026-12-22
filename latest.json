@@ -1,0 +1,23 @@
+{
+  "version": "1.2.3",
+  "tag": "v1.2.3",
+  "name": "v1.2.3",
+  "publishedAt": "2026-12-22T13:01:10.470Z",
+  "assets": [
+    {
+      "name": "Train-Dispatcher-World-portable.exe",
+      "size": 74326704,
+      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.3/Train-Dispatcher-World-portable.exe"
+    },
+    {
+      "name": "Train-Dispatcher-World-Setup.exe",
+      "size": 74493102,
+      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.3/Train-Dispatcher-World-Setup.exe"
+    },
+    {
+      "name": "Train-Dispatcher-World-Launcher.exe",
+      "size": 74315775,
+      "url": "https://github.com/LostHope0131/TrainDispatch-Releases/releases/download/v1.2.3/Train-Dispatcher-World-Launcher.exe"
+    }
+  ]
+}
